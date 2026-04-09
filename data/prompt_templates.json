@@ -1,0 +1,5 @@
+{
+  "direct_instruction": "Answer the following question concisely:\n\nQuestion: {question}\n\nAnswer:",
+  "few_shot": "You are a helpful assistant. Here is an example:\nQ: What is 2 + 2?\nA: 4\n\nNow answer the next question:\nQ: {question}\nA:",
+  "question_answer": "Please provide the best possible answer to this question:\n{question}"
+}

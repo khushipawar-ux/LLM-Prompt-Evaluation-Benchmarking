@@ -1,0 +1,17 @@
+[
+  {
+    "id": "math_001",
+    "question": "What is the sum of 23 and 19?",
+    "answer": "42"
+  },
+  {
+    "id": "history_001",
+    "question": "Who was the first person to walk on the Moon?",
+    "answer": "Neil Armstrong"
+  },
+  {
+    "id": "science_001",
+    "question": "What is the chemical formula for water?",
+    "answer": "H2O"
+  }
+]
